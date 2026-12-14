@@ -1,98 +1,42 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta
-    name="description"
-    content="Projects by Manas Dhawan in time series, statistical modeling, forecasting, and machine learning."
-  >
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected projects by Manas Dhawan in time series, statistical modeling, forecasting, and machine learning.">
   <title>Projects | Manas Dhawan</title>
-
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-  <nav class="site-nav">
-  <div class="nav-links">
-    <a href="index.html">Home</a>
-    <a class="active" href="projects.html">Projects</a>
-  </div>
-</nav>
-
-  <main class="page">
-
-    <section class="content-section projects-page">
-
-      <h1>Projects</h1>
-
-      <p class="section-introduction">
-        Here are some of the statistical modeling and data-analysis projects
-        I have worked on.
-      </p>
-
-      <article class="project">
-
-        <h2>Mortgage Rate Time Series Analysis</h2>
-
-        <p>
-          I analyzed the behavior of U.S. 30-year fixed mortgage rates using
-          a range of time-series methods, including ARIMA, exponential
-          smoothing, ARDL, GARCH models, and stochastic differential equations.
-          I also investigated the relationship between mortgage rates and
-          macroeconomic variables and produced long-term forecasts under
-          several modeling assumptions.
-        </p>
-
-        <p>
-          <a
-            class="project-link"
-            href="https://github.com/manasdhawan/mortgage-rate-time-series-analysis"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            View the project on GitHub →
-          </a>
-        </p>
-
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-nav">
+    <nav class="shell nav-inner" aria-label="Main navigation">
+      <a class="wordmark" href="index.html">Manas Dhawan<span aria-hidden="true">.</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="cv.pdf">CV</a>
+      </div>
+    </nav>
+  </header>
+  <main class="shell page" id="main">
+    <header class="page-heading">
+      <p class="eyebrow">Portfolio / Selected work</p>
+      <h1>Projects.</h1>
+      <p>Explorations in statistical modeling, forecasting, and applied data analysis.</p>
+    </header>
+    <section class="project-list" aria-label="Selected projects">
+      <article class="project-card">
+        <ul class="tags" aria-label="Project topics"><li>Time series</li><li>Econometrics</li><li>Forecasting</li></ul>
+        <h3>Mortgage Rate Time Series Analysis</h3>
+        <p>An analysis of U.S. 30-year fixed mortgage rates, exploring their relationship with macroeconomic variables and constructing long-term forecasts under several modeling assumptions.</p>
+        <h4 style="margin:0">Methods</h4>
+        <ul class="tags"><li>ARIMA</li><li>Exponential smoothing</li><li>ARDL</li><li>GARCH</li><li>Stochastic differential equations</li></ul>
+        <a class="project-link" href="https://github.com/manasdhawan/mortgage-rate-time-series-analysis" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
       </article>
-
-      <!-- Add future projects by copying this article block:
-
-      <article class="project">
-
-        <h2>Project Name</h2>
-
-        <p>
-          Describe what you studied, the methods you used, and the main goal
-          or result of the project.
-        </p>
-
-        <p>
-          <a
-            class="project-link"
-            href="YOUR_GITHUB_LINK"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            View the project on GitHub →
-          </a>
-        </p>
-
-      </article>
-
-      -->
-
+      <!-- Add new projects as article elements using the project-card class. -->
     </section>
-
-    <footer>
-      <p>© 2026 Manas Dhawan</p>
-    </footer>
-
+    <footer><p>© 2026 Manas Dhawan</p><a href="mailto:manasda1@unc.edu">Get in touch ↗</a></footer>
   </main>
-
 </body>
 </html>
